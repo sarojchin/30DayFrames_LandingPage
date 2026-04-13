@@ -5,13 +5,13 @@ import { Badge } from "./ui/Badge";
 const principles = [
   {
     icon: Flame,
-    title: "Tiny daily reps.",
-    body: "Five minutes a day beats a two-hour tutorial you never finish. Habit > hustle.",
+    title: "Daily practice.",
+    body: "Don't binge Youtube videos. Build skill through daily practice",
   },
   {
     icon: Hand,
     title: "Learn by shooting.",
-    body: "Every lesson ends with you actually taking a photo. No passive watching.",
+    body: "Every lesson ends with you taking a photo.",
   },
   {
     icon: TrendingUp,
@@ -26,8 +26,8 @@ export function WhyItWorks() {
       <div className="max-w-2xl">
         <Badge>Why this works</Badge>
         <h2 className="mt-5 font-display text-4xl leading-tight tracking-tight text-ink sm:text-5xl">
-          Courses don't change your photos.{" "}
-          <span className="text-ink/50">Habits do.</span>
+          Great photos come from strong fundamentals.{" "}
+          <span className="text-ink/50">They shape how every image looks and feels.</span>
         </h2>
       </div>
 

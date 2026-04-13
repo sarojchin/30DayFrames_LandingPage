@@ -62,7 +62,7 @@ export function HowItWorks() {
           </div>
           <p className="text-sm text-white/70 sm:max-w-xs sm:text-right">
             Built as a progression — each lesson stacks on the last, so by day
-            30 you're pulling off shots you couldn't have imagined on day 1.
+            30 you're pulling off shots you wouldn't have imagined on day 1.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export function HowItWorks() {
           ))}
         </div>
         <p className="mt-4 text-xs text-white/50">
-          ← You are here, on Day 7 in the sample. Every day is a new, tiny win.
+          ← You are here, on Day 7 in the sample. Every day is a new win.
         </p>
       </div>
     </Section>
