@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 -z-10 bg-grain" aria-hidden />
-      <div className="mx-auto grid w-full max-w-content items-center gap-16 px-6 pb-20 pt-16 md:grid-cols-[1.1fr_0.9fr] md:gap-10 md:pb-28 md:pt-24">
+      <div className="mx-auto grid w-full max-w-content items-center gap-16 px-6 pb-20 pt-8 md:grid-cols-[1.1fr_0.9fr] md:gap-10 md:pb-28 md:pt-14">
         {/* Copy */}
         <div>
           <Badge>
