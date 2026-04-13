@@ -8,7 +8,7 @@ export function FinalCTA() {
           Join the waitlist
         </p>
         <h2 className="mx-auto mt-4 max-w-3xl font-display text-4xl leading-tight tracking-tight sm:text-6xl">
-          30 days from now, your camera roll will look different.{" "}
+          30 days from now, your pictures will look awesome.{" "}
           <span className="italic text-white/60">Get in.</span>
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-white/70">
